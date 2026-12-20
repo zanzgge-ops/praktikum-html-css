@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Praktikum 2 - Teks, Link, dan Gambar dengan CSS Internal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+  body {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    color: #0f2942;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 16px;
+  }
+  h1 { color: #0f2942; }
+  a { color: #0f2942; font-weight: bold; }
+  a:hover { background-color: #e8eff6; color: #091929; text-decoration: none; }
+  code {
+    background-color: #e8eff6;
+    color: #0f2942;
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+  figure { margin: 24px 0; }
+  img { max-width: 100%; height: auto; border-radius: 8px; }
+  figcaption { color: #475569; font-size: 14px; text-align: center; }
+  blockquote {
+    border-left: 4px solid #0f2942;
+    background-color: #e8eff6;
+    margin: 24px 0;
+    padding: 8px 16px;
+  }
+</style>
+</head>
+<body>
+  <h1>Praktikum 2: Teks, Link, dan Gambar</h1>
+
+  <p>
+    Loncat ke:
+    <a href="#gambar-halaman">Gambar pada Halaman</a> |
+    <a href="#kutipan-mdn">Kutipan Referensi</a>
+  </p>
+
+  <p>
+    Kunjungi situs
+    <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a>
+    untuk referensi HTML. Link eksternal terbuka di tab baru karena menggunakan atribut
+    <code>target="_blank"</code>.
+  </p>
+
+  <p>
+    Kembali ke <a href="01-struktur-dasar.html">Praktikum 1</a>
+    (link relatif dalam folder yang sama).
+  </p>
+
+  <h2 id="gambar-halaman">Gambar pada Halaman</h2>
+<figure>
+  <img src="59e284e0de94bd8bdfdbd31edc9f0122.jpg" alt="Referensi desain antarmuka dari Pinterest">
+  <figcaption>Sumber referensi: Pinterest (disimpan lokal di folder VSCode).</figcaption>
+</figure>
+
+  <blockquote id="kutipan-mdn">
+    "HTML adalah bahasa markup standar untuk membuat halaman web."
+    <cite>- MDN Web Docs</cite>
+  </blockquote>
+</body>
+</html>
