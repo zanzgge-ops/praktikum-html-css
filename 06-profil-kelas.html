@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Kelas - Uji Kompetensi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="06-profil-kelas.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Profil Kelas</h1>
+    <p class="tagline">Pendidikan Informatika - Universitas Hamzanwadi</p>
+    <nav aria-label="Navigasi utama">
+      <ul class="nav-list">
+        <li><a href="01-struktur-dasar.html">Praktikum 1</a></li>
+        <li><a href="02-teks-link-gambar.html">Praktikum 2</a></li>
+        <li><a href="03-semantik.html">Praktikum 3</a></li>
+        <li><a href="04-css-dasar.html">Praktikum 4</a></li>
+        <li><a href="05-formulir.html">Praktikum 5</a></li>
+        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="announcements" aria-labelledby="judul-pengumuman">
+      <h2 id="judul-pengumuman" class="section-title">Pengumuman Kelas</h2>
+      <div class="flex-row">
+        <article class="card highlight">
+          <h3>Jadwal Praktikum &amp; Pengumpulan</h3>
+          <p>Seluruh berkas praktikum (5 HTML + 3 CSS) beserta halaman uji kompetensi diperiksa kelengkapan tautan relatifnya sebelum diunggah ke LMS.</p>
+        </article>
+        <article class="card">
+          <h3>Ketentuan Ekstraksi ZIP</h3>
+          <p>Pastikan folder hasil ekstrak dapat dibuka langsung di browser tanpa path terputus, termasuk gambar lokal dan file CSS eksternal.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="media-card card" aria-label="Dokumentasi kelas">
+      <h2>Dokumentasi Kegiatan</h2>
+      <figure class="media-figure">
+        <img src="3ce1bf359a7d3b4991d40bb1cc1e03cd.jpg" alt="Suasana belajar mahasiswa Pendidikan Informatika saat sesi praktikum web dasar di laboratorium komputer">
+        <figcaption>Referensi kegiatan kelas (ganti <code>src</code> dengan file gambar lokal di folder kerja).</figcaption>
+      </figure>
+    </section>
+
+    <section class="form-section" aria-labelledby="judul-kontak">
+      <div class="form-wrapper">
+        <h2 id="judul-kontak">Formulir Kontak Kelas</h2>
+        <p class="subtitle">Interaksi Manusia dan Komputer — Kirim pertanyaan atau catatan untuk kelas.</p>
+        <form action="#" method="post">
+          <div class="field">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap">
+          </div>
+          <div class="field">
+            <label for="email">Email (Wajib)</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+          </div>
+          <div class="field">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan untuk kelas..."></textarea>
+          </div>
+          <div class="actions">
+            <button type="submit">Kirim</button>
+            <button type="reset" class="secondary">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Profil Kelas - Interaksi Manusia dan Komputer</p>
+  </footer>
+</body>
+</html>
